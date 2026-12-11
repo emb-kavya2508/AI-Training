@@ -1,0 +1,5 @@
+Command: npm.cmd run typecheck
+
+> tsc --noEmit
+
+Result: PASS

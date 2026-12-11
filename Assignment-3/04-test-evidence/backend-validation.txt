@@ -1,0 +1,12 @@
+Earlier backend validation for the existing Assignment 2 project:
+
+Command: npm.cmd test -- --runInBand
+Test Suites: 1 passed, 1 total
+Tests: 20 passed, 20 total
+Result: PASS
+
+Command: npm.cmd run typecheck
+Result: PASS
+
+Command: npm.cmd run build
+Result: PASS

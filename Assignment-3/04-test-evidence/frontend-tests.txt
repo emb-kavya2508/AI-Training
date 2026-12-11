@@ -1,0 +1,13 @@
+Command: npm.cmd test -- --runInBand
+
+PASS app/checkout.test.tsx
+PASS app/cart.test.tsx
+PASS app/products.test.tsx
+PASS components/ProductCard.test.tsx
+
+Test Suites: 4 passed, 4 total
+Tests:       15 passed, 15 total
+Snapshots:   0 total
+Time: 3.512 s
+
+Result: PASS

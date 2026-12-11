@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Add employees and browse the employee directory.">
+  <title>Employee Directory</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+
+  <style>
+    main {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+      gap: 2rem;
+      max-width: 70rem;
+      margin: auto;
+      padding: 1rem;
+    }
+
+    input,
+    button {
+      box-sizing: border-box;
+      max-width: 100%;
+      font: inherit;
+    }
+
+    .form-group {
+      display: grid;
+      gap: 0.5rem;
+      margin-bottom: 1rem;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Employee Directory</h1>
+  </header>
+
+  <main>
+    <section aria-labelledby="form-heading">
+      <h2 id="form-heading">Employee Details</h2>
+
+      <form id="employee-form">
+        <div class="form-group">
+          <label for="employee-name">Full name (required)</label>
+          <input
+            type="text"
+            id="employee-name"
+            name="name"
+            autocomplete="name"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="employee-email">Email address (required)</label>
+          <input
+            type="email"
+            id="employee-email"
+            name="email"
+            autocomplete="email"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="employee-department">Department (required)</label>
+          <input
+            type="text"
+            id="employee-department"
+            name="department"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="employee-salary">Salary (required)</label>
+          <input
+            type="number"
+            id="employee-salary"
+            name="salary"
+            min="0.01"
+            step="0.01"
+            required
+          >
+        </div>
+
+        <button type="submit">Add Employee</button>
+      </form>
+    </section>
+
+    <section aria-labelledby="list-heading">
+      <h2 id="list-heading">Employee List</h2>
+      <p id="empty-message">No employees added yet.</p>
+      <ul id="employee-list" aria-label="Employees"></ul>
+      <p id="directory-status" role="status"></p>
+    </section>
+  </main>
+</body>
+</html>

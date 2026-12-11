@@ -1,0 +1,11 @@
+Command: npm.cmd run build
+
+> next build
+
+Result: PASS
+Next.js 14.2.25 compiled successfully.
+Static pages generated successfully.
+
+Non-blocking warnings:
+- app/cart/page.tsx uses <img> instead of Next.js <Image>.
+- components/ProductCard.tsx uses <img> instead of Next.js <Image>.
